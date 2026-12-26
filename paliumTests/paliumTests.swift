@@ -217,7 +217,7 @@ struct CDNClientTests {
 
     @Test func fileURLConstruction() {
         let url = CDNClient.fileURL(version: "1.2.3", path: "Client/PaliaClient.exe")
-        #expect(url.absoluteString == "https://dl.palia.com/bundle/Palia/v/1.2.3/windows/file/Client/PaliaClient.exe")
+        #expect(url.absoluteString == "https://downloads.palia.com/bundles/Palia/versions/1.2.3/windows/files/Client/PaliaClient.exe")
     }
 
     @Test func fileURLWithSpaces() {
