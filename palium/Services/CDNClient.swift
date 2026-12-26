@@ -3,7 +3,7 @@ import CryptoKit
 
 nonisolated enum CDNClient {
 
-    static let baseURL = "https://dl.palia.com"
+    static let baseURL = "https://downloads.palia.com"
     static let bundle = "Palia"
     static let channel = "live"
     static let platform = "windows"
@@ -41,7 +41,7 @@ nonisolated enum CDNClient {
     }
 
     static func downloadManifest(version: String) async throws -> Data {
-        let url = URL(string: "\(baseURL)/bundle/\(bundle)/v/\(version)/\(platform)/manifest")!
+        let url = URL(string: "\(baseURL)/bundles/\(bundle)/versions/\(version)/\(platform)/manifest")!
         let (data, response) = try await URLSession.shared.data(from: url)
 
         if let httpResponse = response as? HTTPURLResponse, httpResponse.statusCode != 200 {
@@ -52,10 +52,10 @@ nonisolated enum CDNClient {
 
     static func fileURL(version: String, path: String) -> URL {
         let encodedPath = path.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? path
-        guard let url = URL(string: "\(baseURL)/bundle/\(bundle)/v/\(version)/\(platform)/file/\(encodedPath)") else {
+        guard let url = URL(string: "\(baseURL)/bundles/\(bundle)/versions/\(version)/\(platform)/files/\(encodedPath)") else {
             // Fallback: percent-encode the entire path component to handle edge cases
             let safeEncoded = path.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? path
-            return URL(string: "\(baseURL)/bundle/\(bundle)/v/\(version)/\(platform)/file/\(safeEncoded)")!
+            return URL(string: "\(baseURL)/bundles/\(bundle)/versions/\(version)/\(platform)/files/\(safeEncoded)")!
         }
         return url
     }
