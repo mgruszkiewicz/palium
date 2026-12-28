@@ -6,6 +6,16 @@
         <description>Most recent Palium releases</description>
         <language>en</language>
         <item>
+            <title>Version 1.2.1</title>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.7</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://mgruszkiewicz.github.io/palium/notes/1.2.1.html</sparkle:releaseNotesLink>
+            <sparkle:fullReleaseNotesLink>https://github.com/mgruszkiewicz/palium/releases</sparkle:fullReleaseNotesLink>
+            <pubDate>Mon, 28 Dec 2026 21:58:43 +0000</pubDate>
+            <enclosure url="https://github.com/mgruszkiewicz/palium/releases/download/v1.2.1/Palium-1.2.1.zip" sparkle:edSignature="p+mDymslOpAQaDtMCXX0TSQKpd/HHHXnLgwo/YnRkEkn4ahUH+rkRLhvDBWd8TAKrbRnIboXxlvjRBcOY2AXBw==" length="1476347" type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.2.0</title>
             <sparkle:version>12</sparkle:version>
             <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
